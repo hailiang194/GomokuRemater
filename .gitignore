@@ -1,0 +1,5 @@
+build/
+.vscode/
+.idea/
+*.user
+compile_commands.json
